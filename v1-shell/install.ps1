@@ -1,4 +1,4 @@
-# Installa la statusline PowerShell per Claude Code
+﻿# Installa la statusline PowerShell per Claude Code
 # Copia lo script in ~/.claude/ e aggiorna ~/.claude/settings.json
 
 $ErrorActionPreference = "Stop"

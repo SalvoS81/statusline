@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(head -5 find /c/Users/salvo/.claude -name credentials*)"
-    ]
-  }
-}
